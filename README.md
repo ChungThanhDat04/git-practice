@@ -1,3 +1,3 @@
 # Git Practice
 
-Giới thiệu: Tôi là <ChungThanhDat>, MSSV <224210>.
+Giới thiệu: <ChungThanhDat>, <224210>.
