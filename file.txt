@@ -1,1 +1,2 @@
 Dòng 4: Thêm tính năng mới
+Dòng 5: Sửa lỗi nhỏ
